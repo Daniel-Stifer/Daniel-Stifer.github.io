@@ -1,0 +1,81 @@
+
+canvas {
+    width: 80vw;
+    height: 70vh;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Orbitron', sans-serif;
+}
+
+/* ===== FONDO GENERAL ===== */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+}
+
+/* ===== CONTENEDOR DEL JUEGO ===== */
+.game-container {
+    text-align: center;
+    padding: 20px;
+
+    background: rgba(0, 0, 0, 0.6);
+    border-radius: 20px;
+
+    backdrop-filter: blur(10px);
+
+    box-shadow: 0 0 40px rgba(0,0,0,0.8);
+}
+
+/* ===== TITULO ===== */
+h1 {
+    color: white;
+    margin-bottom: 15px;
+    font-size: 32px;
+
+    text-shadow: 0 0 10px #fff, 0 0 20px #0ff;
+}
+
+/* ===== CANVAS ===== */
+canvas {
+    border: 3px solid white;
+    border-radius: 12px;
+
+    background-color: black;
+
+    box-shadow: 
+        0 0 10px #fff,
+        0 0 20px #0ff,
+        0 0 40px #0ff;
+
+    transition: transform 0.2s ease;
+}
+
+/* ===== EFECTO HOVER ===== */
+canvas:hover {
+    transform: scale(1.02);
+}
+
+/* ===== EFECTO GLOW ANIMADO ===== */
+@keyframes glow {
+    0% {
+        box-shadow: 0 0 10px #0ff;
+    }
+    50% {
+        box-shadow: 0 0 25px #0ff;
+    }
+    100% {
+        box-shadow: 0 0 10px #0ff;
+    }
+}
+
+canvas {
+    animation: glow 2s infinite;
+}
